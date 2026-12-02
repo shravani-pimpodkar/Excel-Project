@@ -1,0 +1,18 @@
+1. data cleaning
+	- remove duplicates: data->remove duplicates-> select all
+
+2. Find and Replace: (F,M,S in martial status and gender cant be understood by the user accessing the dashboard)
+	-ctrl+h -> finds and replace
+
+3. age: (while making dashboards, numbers can be tricky and lengthy. make them in brackets or range)
+	=IF(L1026>60, "Old", IF(L1026>=44,"Middle Aged",IF(L1026<44, "Adult")))
+
+4. make pivot tables:
+	it helps make dashboards.
+	go to pivot table sheet -> insert -> pivot table
+	- avg income of who bought and did not buy a bike
+	- distance travelled and if they bought a bike
+	- ages who bought the bikes
+5. Create dashboards
+	- drag dashboards and align. use analyser -> insert slicer.
+	- select slicer -> slicer -> report dashboard -> select the pivot tables to consider
